@@ -1,0 +1,2 @@
+develop 에서 바로 그냥 footer 만들어서 작업해버림
+footer 브랜치에서 footer 작업
